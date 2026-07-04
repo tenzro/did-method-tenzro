@@ -1,9 +1,9 @@
 # did:tenzro
 
-Specification for the `did:tenzro` DID method — decentralized identifiers anchored on the Tenzro Ledger.
+This repository is retired. The canonical `did:tenzro` specification lives in the Tenzro Network monorepo and is the version registered with W3C.
 
-- **Specification:** [`spec.md`](./spec.md)
-- **W3C method registration:** <https://github.com/w3c/did-extensions/pulls?q=tenzro>
+- **Specification:** <https://github.com/tenzro/tenzro-network/blob/main/docs/did-method-tenzro.md>
+- **W3C method registration:** <https://github.com/w3c/did-extensions/blob/main/methods/tenzro.json>
 - **Implementation:** [`tenzro-identity`](https://github.com/tenzro/tenzro-network) crate (Tenzro Network monorepo)
 - **Whitepaper:** <https://tenzro.com>
 
